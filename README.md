@@ -290,6 +290,13 @@ Integration tests use **Testcontainers** with a real PostgreSQL container, so Do
 running. The current suite covers the customer entity lifecycle and the account-movement flow:
 balance update, insufficient balance and persisted state.
 
+## Continuous integration
+
+The [CI workflow](.github/workflows/ci.yml) builds and tests both services on every push to `main`
+and on every pull request. It uses JDK 21, the Maven Wrapper and Testcontainers, so the integration
+tests run against a real PostgreSQL container. Results are available in
+[GitHub Actions](https://github.com/Jefersson7/banco-msa/actions).
+
 ## Project structure
 
 ```
