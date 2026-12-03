@@ -75,7 +75,7 @@ docker compose up -d --build
 ```
 
 ```bash
-docker compose ps           # todos los servicios deben quedar "healthy"/"running"
+docker compose ps           # las bases deben quedar "healthy" y las apps "running"
 ```
 
 Los microservicios se comunican por nombre de servicio dentro de la red de Docker: `http://msa-clientes:8081` y `http://msa-cuentas:8082`. Las bases de datos siguen usando el puerto interno `5432`.
