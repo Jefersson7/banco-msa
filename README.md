@@ -102,6 +102,13 @@ curl http://localhost:8081/actuator/health
 curl http://localhost:8082/actuator/health
 ```
 
+Interactive API documentation is available while the services are running:
+
+- msa-clientes: <http://localhost:8081/swagger-ui.html>
+- msa-cuentas: <http://localhost:8082/swagger-ui.html>
+
+The OpenAPI JSON is exposed at `/v3/api-docs` on each service.
+
 Stop the environment:
 
 ```bash
