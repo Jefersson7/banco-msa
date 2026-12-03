@@ -294,8 +294,16 @@ cd msa-cuentas  && ./mvnw test
 ```
 
 Integration tests use **Testcontainers** with a real PostgreSQL container, so Docker must be
-running. The current suite covers the customer entity lifecycle and the account-movement flow:
-balance update, insufficient balance and persisted state.
+running. The suite covers:
+
+- customer lifecycle, duplicate identification and validation errors;
+- account balance rules: income, outcome, insufficient balance and zero-value movements;
+- movement validation: type/sign mismatch, inactive accounts and immutable accounting data;
+- account statements grouped by account;
+- HTTP error mapping for `400`, `404`, `409` and `422`.
+
+The account-movement integration flow creates an account, registers a movement, verifies the
+persisted balance and checks that a rejected movement leaves the balance untouched.
 
 ## Continuous integration
 
