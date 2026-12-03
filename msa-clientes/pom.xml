@@ -51,6 +51,12 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-restclient</artifactId>
 		</dependency>
+		<!-- OpenAPI documentation and Swagger UI -->
+		<dependency>
+			<groupId>org.springdoc</groupId>
+			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+			<version>3.2.1</version>
+		</dependency>
 		<!-- BCrypt para el hash de la contraseña. Se usa solo el módulo crypto:
 		     sin spring-boot-starter-security, que instalaría su cadena de filtros. -->
 		<dependency>

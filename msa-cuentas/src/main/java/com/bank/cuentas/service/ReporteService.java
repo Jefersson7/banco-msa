@@ -64,7 +64,7 @@ public class ReporteService {
 
 	/**
 	 * Agrupa los movimientos por cuenta conservando el orden de llegada (fecha
-	 * ascendente) y calcula el saldo al inicio del rango.
+	 * ascendente).
 	 */
 	private List<ReporteCuentaResponse> agruparPorCuenta(List<Movimiento> movimientos) {
 		Map<String, List<Movimiento>> porCuenta = new LinkedHashMap<>();
